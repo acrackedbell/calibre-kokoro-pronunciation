@@ -135,7 +135,7 @@ class KokoroPronunciationsPlugin(InterfaceActionBase):
     name = "Kokoro Pronunciations"
     description = "Custom Kokoro TTS pronunciations with optional remote GPU server offload"
     supported_platforms = ["linux", "osx", "windows"]
-    author = "nyte"
+    author = "George Bell"
     version = (1, 4, 1)
     minimum_calibre_version = (9, 0, 0)
     actual_plugin = "calibre_plugins.kokoro_pronunciations.ui:KokoroPronunciationsAction"
